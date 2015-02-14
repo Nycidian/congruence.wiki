@@ -10,6 +10,8 @@ When dealing with lists or other ordered iterables one could also look at their 
 
 There is another way of looking at iterables and that is like a polygon.
 
+![Cyclic Iterables](http://i.imgur.com/pJb7pQX.png)
+
 ###Shape
 
 Shape in geometry has to deal with how relate to themselves. The shape of a circle is seen by its diameter which is the measure between it's center and edge. the shape of a polygon is seen by the length of each side and the angle between them. So in a computational sense the shape of a ordered list would be seen by looking at each object in a list and their relation to each other.
