@@ -4,10 +4,11 @@ In a geometric sense congruence(≅) means that two shapes have the same size an
 ![Congruent Triangles](http://i.imgur.com/e5DYSkx.png)
 
 
-When dealing with lists or other ordered iterables one could also look at their congruence, but given non-cyclic ordered iterables this has little use as only two ordered iterables that have equal outputs will be congruent, which is trivial to check using equality and `reversed()`.
+When dealing with lists or other ordered iterables one could also look at their congruence. One option is to treat the iterables as if they were line segments, a geometric shape with a distinct start and end point this is trivial using equality and `reversed()`. 
 
 ![Incongruent Iterables](http://i.imgur.com/HDXZF70.png)
 
+There is another way of looking at iterables and that is like a polygon.
 
 ###Shape
 
