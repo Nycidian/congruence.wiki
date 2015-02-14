@@ -4,6 +4,7 @@ In a geometric sense congruence(≅) means that two shapes have the same size an
 
 When dealing with lists or other ordered iterables one could also look at their congruence, one just must find analogies for each term.
 
+![Trig](http://i.imgur.com/rtbpW9x.png)
 ###Shape
 
 Shape in geometry has to deal with how relate to themselves. The shape of a circle is seen by its diameter which is the measure between it's center and edge. the shape of a polygon is seen by the length of each side and the angle between them. So in a computational sense the shape of a ordered list would be seen by looking at each object in a list and their relation to each other.
@@ -93,4 +94,3 @@ Once you have a unique position you then can build a Congruent Hash. This is a h
 Given `list('a', 'b', 'c', 'd')` the max hash would be 'd' giving this for a congruent hash.
 
 `hash(('Congruent Hash', frozenset('dabc', 'dcba')))`
-
