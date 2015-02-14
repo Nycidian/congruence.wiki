@@ -6,7 +6,7 @@ In a geometric sense congruence(≅) means that two shapes have the same size an
 
 When dealing with lists or other ordered iterables one could also look at their congruence. One option is to treat the iterables as if they were line segments, a geometric shape with a distinct start and end point this is trivial using equality and `reversed()`. 
 
-![Incongruent Iterables](http://i.imgur.com/HDXZF70.png)
+![Flat Iterables](http://i.imgur.com/FBkuon0.png)
 
 There is another way of looking at iterables and that is like a polygon.
 
