@@ -1,10 +1,14 @@
 #Congruence
 
-In a geometric sense congruence(≅) means that two shapes have the same size and shape or each has the same size and shape as the others reflection. If by using Rigid Motions; translation, rotations, and reflection or any combination of the aforementioned on the opposite shape and both shapes become identical they are congruent.
+In a geometric sense congruence(≅) means that two shapes have the same size and shape or each has the same size and shape as the others reflection. By using Rigid Motions; translation, rotations, and reflection or any combination of the aforementioned, if two shapes can overlay each other in all regards, they are congruent shapes.
+![Congruent Triangles](http://i.imgur.com/e5DYSkx.png)
 
-When dealing with lists or other ordered iterables one could also look at their congruence, one just must find analogies for each term.
 
-![Trig](http://i.imgur.com/rtbpW9x.png)
+When dealing with lists or other ordered iterables one could also look at their congruence, but given non-cyclic ordered iterables this has little use as only two ordered iterables that have equal outputs will be congruent, which is trivial to check using equality and `reversed()`.
+
+![Incongruent Iterables](http://i.imgur.com/HDXZF70.png)
+
+
 ###Shape
 
 Shape in geometry has to deal with how relate to themselves. The shape of a circle is seen by its diameter which is the measure between it's center and edge. the shape of a polygon is seen by the length of each side and the angle between them. So in a computational sense the shape of a ordered list would be seen by looking at each object in a list and their relation to each other.
