@@ -1,5 +1,5 @@
 ##_initialization_
-######Congruence(alpha_iterable=None, reflect=True, cyclic=True) 
+######Congruence(alpha_iterable=None, reflect=True, cyclic=False) 
 
 
 * alpha_iterable: This must be a ordered immutable iterable (tuple, string, etc.) or None
@@ -41,13 +41,13 @@ A frozenset that contains a string and one/two iterables. The string denotes the
 
 ##_Instance Methods_
 
-######_\<instance\>_.reset(alpha_iterable=None, reflect=True, cyclic=True)
+######_\<instance\>_.reset(alpha_iterable=None, reflect=True, cyclic=False)
 Effectively reinitialized the instance of Congruence.
 
 ######_\<instance\>_.set_reflect(reflect=False)
 Sets the reflect Boolean. Defaults to the opposite of the initialization default.
 
-######_\<instance\>_.set_cyclic(cyclic=False)
+######_\<instance\>_.set_cyclic(cyclic=True)
 Sets the cyclic Boolean. Defaults to the opposite of the initialization default.
 
 ######_\<instance\>_.make_congruence_set(iterable, cyclic=None, reflect=None)
