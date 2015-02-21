@@ -4,14 +4,14 @@ In a geometric sense congruence(≅) means that two shapes have the same size an
 ![Congruent Triangles](http://i.imgur.com/e5DYSkx.png)
 
 
-When dealing with lists or other ordered iterables one could also look at their congruence. 
+When dealing with sequences one could also look at their congruence. 
 
-One option is to treat the iterables in a linear fashion like a line with a distinct start and end point. 
+One option is to treat the sequences in a linear fashion like a line with a distinct start and end point. 
 
-![Flat Iterables](http://i.imgur.com/FBkuon0.png)
+![Linear Sequences](http://i.imgur.com/FBkuon0.png)
 
-There is another way of looking at iterables in cyclic fashion like a polygon. If viewed as a polygon then the iterable has no definitive start or end. The iterables order then can be rotated by moving either end to the other end, this maintains the relative order between each item but not the overall order.
+There is another way of looking at sequences in cyclic fashion like a polygon. If viewed as a polygon then the sequences can be treated as if it had no definitive start or end. The sequences order then can be rotated by moving either the start or beginning to the opposite this maintains the relative order between each item in the sequence but not the order of the sequence.
 
-![Cyclic Iterables](http://i.imgur.com/pJb7pQX.png)
+![Cyclic Sequences](http://i.imgur.com/pJb7pQX.png)
 
-This module allows iterables to be compared for congruence in either a linear or a cyclic fashion, by default it also includes reflection comparison but this can be turned off.
+This module allows sequences to be compared for congruence in a linear fashion by default but may also compare in a cyclic fashion, by default it also includes reflection comparison but this may be disabled.
