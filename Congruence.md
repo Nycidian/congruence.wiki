@@ -5,6 +5,8 @@
 * alpha_iterable: This must be a ordered immutable iterable (tuple, string, etc.) or None
 * reflect: Boolean
 * cyclic: Boolean
+
+_The alpha_iterable does not accept a mutable ordered iterable due to it being a storage of not only the iterable but the congruence set of that iterable.  The congruence set requires an immutable iterable. If you must compare mutable ordered iterables you can initialize an empty instance and then call the instance with only the beta and omega iterables which allows two mutable iterables to be compared for congruence._
   
 ##_Callable_
 ######_\<instance\>_(beta_iterable=None, omega_iterable=None) 
