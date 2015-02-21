@@ -54,7 +54,7 @@ Sets the cyclic Boolean. Defaults to the opposite of the initialization default.
 Returns a frozenset that should only be shared between congruent ordered iterables modified by the Boolean values of reflect and cyclic. If either cyclic or reflect are not set (default to None) then this method will use the value of the variables of the instance object.
 
 
-##_Hashing_
+##_Dunder Methods_
 ######hash(_\<instance\>_)
 Will return a hash of the current _\<instance\>_.congruence_set
 
