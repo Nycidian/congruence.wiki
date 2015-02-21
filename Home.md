@@ -8,7 +8,7 @@ When dealing with lists or other ordered iterables one could also look at their 
 
 ![Flat Iterables](http://i.imgur.com/FBkuon0.png)
 
-There is another way of looking at iterables and that is like a polygon.
+There is another way of looking at iterables, like a polygon. If viewed as a polygon then the iterable has not definitive start or end. The iterables order then can be rotated by moving either end to the other end, this maintains the relative order between each item but not the overall order.
 
 ![Cyclic Iterables](http://i.imgur.com/pJb7pQX.png)
 
