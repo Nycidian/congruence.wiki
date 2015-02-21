@@ -28,17 +28,27 @@ ordered immutable iterable |ordered iterable|ordered iterable| alpha_iterable â‰
 ##_Instance Variables_
 
 ######_\<instance\>_.alpha_iterable
-Contains a stored ordered immutable iterable
+A stored ordered immutable iterable
 
 ######_\<instance\>_.reflect
-Boolean that determines whether reversed iterables will also be compared for congruence.
+Boolean that determines whether reversed iterables will also be compared for congruence. Should not be set directly use _\<instance\>_.set_reflect().
 
 ######_\<instance\>_.cyclic
-Boolean that determines whether the  iterables will be compared as linear or cyclic.
+Boolean that determines whether the  iterables will be compared as linear or cyclic. Should not be set directly use _\<instance\>_.set_cyclic().
 
 ######_\<instance\>_.congruence_set
-A frozenset that contains a string and one or two iterables. The string denotes the congruence type. The iterables are derived form the alpha iterable and whether the instance is cyclic/reflected. Two instances of two congruent iterables will have identical congruence sets.
+A frozenset that contains a string and one/two iterables. The string denotes the congruence type. The iterables are derived form the alpha iterable and whether the instance is cyclic/reflected. Two instances of two congruent iterables will have identical congruence sets. This should not be set directly.
 
+##_Instance Methods_
+
+######_\<instance\>_.reset(alpha_iterable=None, reflect=True, cyclic=True)
+Effectively reinitialized the instance of Congruence.
+
+######_\<instance\>_.set_reflect(reflect=False)
+Sets the reflect Boolean. Defaults to the opposite of the initialization default.
+
+######_\<instance\>_.set_cyclic(cyclic=False)
+Sets the cyclic Boolean. Defaults to the opposite of the initialization default.
 
 ##_Hashing_
 ######_hash(\<instance\>_)
