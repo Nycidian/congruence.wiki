@@ -50,5 +50,13 @@ Sets the reflect Boolean. Defaults to the opposite of the initialization default
 ######_\<instance\>_.set_cyclic(cyclic=False)
 Sets the cyclic Boolean. Defaults to the opposite of the initialization default.
 
+######_\<instance\>_.make_congruence_set(iterable, cyclic=None, reflect=None)
+Returns a frozenset that should only be shared between congruent ordered iterables modified by the Boolean values of reflect and cyclic. If either cyclic or reflect are not set (default to None) then this method will use the value of the variables of the instance object.
+
+
 ##_Hashing_
-######_hash(\<instance\>_)
+######hash(_\<instance\>_)
+Will return a hash of the current _\<instance\>_.congruence_set
+
+######_\<instance\>_ == _\<object\>_
+compares the hash of the \<instance\>_ to the hash of the _\<object\>_ returns true if they are equal, false otherwise
