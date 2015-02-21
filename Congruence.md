@@ -2,7 +2,7 @@
 ######Congruence(alpha_iterable=None, reflect=True, cyclic=True) 
 
 
-* alpha_iterable: This must be a ordered non-mutable iterable (tuple, string, etc.) or None
+* alpha_iterable: This must be a ordered immutable iterable (tuple, string, etc.) or None
 * reflect: Boolean
 * cyclic: Boolean
   
@@ -19,16 +19,16 @@ alpha_iterable | beta_iterable| omega_iterable | Action
 :---: | :---: | :---: | ---:
 _any_ |None|_any_|None → alpha_iterable
 None |ordered iterable|ordered iterable| beta_iterable ≅ omega_iterable
-None |ordered non-mutable iterable|None| beta_iterable → alpha_iterable
+None |ordered immutable iterable|None| beta_iterable → alpha_iterable
 None |ordered mutable iterable|None| Raises TypeError 
-ordered non-mutable iterable |ordered iterable|None| alpha_iterable ≅ beta_iterable
-ordered non-mutable iterable |ordered iterable|ordered iterable| alpha_iterable ≅ beta_iterable ≅ omega_iterable
+ordered immutable iterable |ordered iterable|None| alpha_iterable ≅ beta_iterable
+ordered immutable iterable |ordered iterable|ordered iterable| alpha_iterable ≅ beta_iterable ≅ omega_iterable
 
 
 ##_Instance Variables_
 
 ######_\<instance\>_.alpha_iterable
-Contains a stored ordered non-mutable iterable
+Contains a stored ordered immutable iterable
 
 ######_\<instance\>_.reflect
 Boolean that determines whether reversed iterables will also be compared for congruence.
