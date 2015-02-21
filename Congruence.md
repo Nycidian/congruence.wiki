@@ -59,4 +59,4 @@ Returns a frozenset that should only be shared between congruent ordered iterabl
 Will return a hash of the current _\<instance\>_.congruence_set
 
 ######_\<instance\>_ == _\<object\>_
-compares the hash of the \<instance\>_ to the hash of the _\<object\>_ returns true if they are equal, false otherwise
+compares the hash of the _\<instance\>_ to the hash of the _\<object\>_ returns true if they are equal, false otherwise
